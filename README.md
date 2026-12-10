@@ -568,6 +568,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Raghvendra0701/DSA/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Raghvendra0701/DSA/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Depth-First Search
@@ -575,6 +576,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Raghvendra0701/DSA/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Raghvendra0701/DSA/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## Binary Tree
@@ -582,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Raghvendra0701/DSA/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0226-invert-binary-tree) |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Raghvendra0701/DSA/tree/master/0257-binary-tree-paths) |
 | [0543-diameter-of-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0543-diameter-of-binary-tree) |
 ## DP on Trees
@@ -593,4 +596,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0100-same-tree](https://github.com/Raghvendra0701/DSA/tree/master/0100-same-tree) |
 | [0226-invert-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0226-invert-binary-tree) |
+## Binary Lifting
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Lowest Common Ancestor
+|  |
+| ------- |
+| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Raghvendra0701/DSA/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 <!---LeetCode Topics End-->
