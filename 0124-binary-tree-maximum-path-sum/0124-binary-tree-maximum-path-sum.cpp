@@ -1,0 +1,21 @@
+
+class Solution {
+public:
+    int ans = INT_MIN;
+
+    int sum(TreeNode* root) {
+        if(root == NULL) return 0;
+
+        int left = max(0, sum(root->left));
+        int right = max(0, sum(root->right));
+
+        ans = max(ans, root->val + left + right);
+
+        return root->val + max(left, right);
+    }
+
+    int maxPathSum(TreeNode* root) {
+        sum(root);
+        return ans;
+    }
+};
